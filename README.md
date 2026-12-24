@@ -47,3 +47,5 @@
 ## 南京邮电大学
 [南京邮电大学通识课程历年资料](https://github.com/NJUPTFreeExams/NJUPT-General-Free-Exams)
 
+## 深圳理工大学
+[SUAT 手册（深圳理工大学学生百科、课程学习指南、GPA 在线计算器与每日校园简报）](https://suat-handbook.netlify.app/)（[GitHub 仓库](https://github.com/kale2222/suat-handbook)）
